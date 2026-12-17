@@ -1,5 +1,7 @@
 # Escola Conectada
 
+![Página inicial da Escola Conectada](./portfolio-preview.png)
+
 Protótipo de uma plataforma de educação tecnológica. O projeto reúne uma página institucional, catálogo de cursos e uma área de acesso para estudantes, com autenticação preparada para integração ao Supabase.
 
 ## Partes da aplicação
